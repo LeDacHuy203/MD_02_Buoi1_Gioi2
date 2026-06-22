@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Gioi2 {
-    static void main() {
+    static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("Nhap chieu dai va chieu rong cua hinh chu nhat:");
