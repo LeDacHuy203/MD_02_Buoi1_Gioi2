@@ -11,8 +11,8 @@ public class Gioi2 {
         float b = Float.parseFloat(scanner.nextLine());
 
 
-        System.out.printf("Dien tich = %.2f\n", a * b);
-        System.out.printf("Chu vi  = %.2f\n", (a+b)*2);
+        System.out.printf("Diện tích: %.2f\n", a * b);
+        System.out.printf("Chu vi: %.2f\n", (a+b)*2);
 
     }
 }
